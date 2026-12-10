@@ -1,0 +1,167 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.card__image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 220px;
+  background: var(--image-bg);
+  border-radius: calc(var(--radius) - 6px);
+  overflow: hidden;
+}
+
+.card__image img {
+  height: 84%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.18));
+  transition: transform 0.35s ease;
+}
+
+.card:hover .card__image img {
+  transform: scale(1.06) rotate(-2deg);
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 14px 14px;
+}
+
+.card__title {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.card__rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  font-size: 17px;
+  line-height: 1;
+  color: #d9d9d6;
+}
+
+.star--on {
+  color: var(--star);
+}
+
+.card__reviews {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.card__desc {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #3a3a38;
+  min-height: 63px;
+}
+
+.card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin-top: 18px;
+}
+
+.tag {
+  font-size: 12px;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+
+.card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.info-row dt {
+  font-weight: 500;
+}
+
+.info-row dd {
+  color: var(--muted);
+}
+
+.afford__on {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.afford__off {
+  color: #c9c9c5;
+}
+
+.card__btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 15px 20px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.card__info + .card__btn {
+  margin-top: 28px;
+}
+
+.card__btn:hover {
+  background: var(--text);
+  border-color: var(--text);
+  color: #fff;
+}
+
+.card__btn:active {
+  transform: scale(0.98);
+}
+
+.card__btn:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
