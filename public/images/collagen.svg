@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260">
+  <defs>
+    <linearGradient id="j" x1="0" x2="1"><stop offset="0" stop-color="#dcdcd8"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#cfcfca"/></linearGradient>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#7fb1d6"/><stop offset=".5" stop-color="#a9d0ea"/><stop offset="1" stop-color="#78a9cf"/></linearGradient>
+  </defs>
+  <rect x="34" y="10" width="152" height="40" rx="10" fill="#1d2b3a"/>
+  <rect x="34" y="40" width="152" height="10" fill="#14202c"/>
+  <path d="M30 52h160v186c0 9-7 16-16 16H46c-9 0-16-7-16-16z" fill="url(#j)"/>
+  <rect x="30" y="72" width="160" height="130" fill="url(#l)"/>
+  <text x="110" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#14324a">COLLAGEN</text>
+  <rect x="70" y="120" width="80" height="1.5" fill="#14324a" opacity=".35"/>
+  <text x="110" y="142" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#1f4766">protein powder</text>
+  <text x="110" y="182" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#2f5a7a">unflavored · 30 servings</text>
+  <rect x="40" y="58" width="10" height="186" rx="5" fill="#fff" opacity=".5"/>
+</svg>
