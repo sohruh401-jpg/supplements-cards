@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280">
+  <defs>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#2f2440"/><stop offset=".45" stop-color="#5b4a6e"/><stop offset="1" stop-color="#2f2440"/></linearGradient>
+    <linearGradient id="c" x1="0" x2="1"><stop offset="0" stop-color="#d9d6cf"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#cfccc4"/></linearGradient>
+  </defs>
+  <rect x="58" y="8" width="84" height="42" rx="8" fill="url(#c)"/>
+  <rect x="58" y="20" width="84" height="2" fill="#bdb9b0"/><rect x="58" y="30" width="84" height="2" fill="#bdb9b0"/><rect x="58" y="40" width="84" height="2" fill="#bdb9b0"/>
+  <path d="M62 50h76v10c22 8 32 22 32 44v148c0 14-10 22-24 22H54c-14 0-24-8-24-22V104c0-22 10-36 32-44z" fill="url(#b)"/>
+  <circle cx="70" cy="240" r="9" fill="#7d6a93"/><circle cx="130" cy="236" r="9" fill="#7d6a93"/><circle cx="100" cy="246" r="8" fill="#6c5a82"/>
+  <rect x="44" y="118" width="112" height="104" rx="6" fill="#f3eee6"/>
+  <text x="100" y="152" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#2a2a2a">SLEEP</text>
+  <rect x="62" y="166" width="76" height="1.5" fill="#2a2a2a" opacity=".3"/>
+  <text x="100" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#444">sleep tight</text>
+  <text x="100" y="206" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#777">30 servings</text>
+  <rect x="38" y="70" width="10" height="170" rx="5" fill="#fff" opacity=".22"/>
+</svg>
